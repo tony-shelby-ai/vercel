@@ -2,3 +2,5 @@ publier.command
 LISEZMOI-EDITION.md
 .DS_Store
 activer-capi.command
+envoyer-github.command
+.gitignore

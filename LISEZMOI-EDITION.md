@@ -27,3 +27,7 @@ Si une mise en ligne casse quelque chose : dans Vercel, projet hellomedia-agency
 - Les boutons « Réserver mon appel » ouvrent Calendly dans une fenêtre sur le site. Pour changer le lien Calendly, remplace l'adresse `https://calendly.com/...` dans les 3 pages `fr/`, `en/`, `pl/index.html` (garde l'attribut `data-cta`).
 - Mesure, seulement après « Accepter » sur le bandeau cookies : clic sur un bouton = « Contact » (Meta) et `cta_click` (GA4) ; réservation confirmée = « Schedule » (Meta) et `generate_lead` (GA4).
 - Jeton Meta de l'API Conversions : à changer seulement s'il expire, en double-cliquant sur `activer-capi.command`.
+
+## GitHub
+- Le code du site est aussi sur https://github.com/tony-shelby-ai/vercel (copie de sauvegarde et historique des versions).
+- Après une modification : double-clic sur `envoyer-github.command` (envoie sur GitHub), puis sur `publier.command` (met en ligne).
