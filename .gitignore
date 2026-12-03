@@ -1,0 +1,12 @@
+# Dossiers et fichiers à ne jamais envoyer sur GitHub
+node_modules/
+.vercel/
+.env
+.env.*
+*.pem
+.DS_Store
+._*
+*~
+# Fichiers temporaires de Synology Drive
+@eaDir/
+*.SynologyWorkingDirectory
