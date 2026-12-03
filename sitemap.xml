@@ -2,23 +2,26 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://hellomedia-agency.com/fr/</loc>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://hellomedia-agency.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hellomedia-agency.com/en/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://hellomedia-agency.com/pl/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://hellomedia-agency.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hellomedia-agency.com/"/>
   </url>
   <url>
     <loc>https://hellomedia-agency.com/en/</loc>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://hellomedia-agency.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hellomedia-agency.com/en/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://hellomedia-agency.com/pl/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://hellomedia-agency.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hellomedia-agency.com/"/>
   </url>
   <url>
     <loc>https://hellomedia-agency.com/pl/</loc>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://hellomedia-agency.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hellomedia-agency.com/en/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://hellomedia-agency.com/pl/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://hellomedia-agency.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hellomedia-agency.com/"/>
   </url>
 </urlset>

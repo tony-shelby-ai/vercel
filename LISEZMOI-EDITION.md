@@ -31,3 +31,8 @@ Si une mise en ligne casse quelque chose : dans Vercel, projet hellomedia-agency
 ## GitHub
 - Le code du site est aussi sur https://github.com/tony-shelby-ai/vercel (copie de sauvegarde et historique des versions).
 - Après une modification : double-clic sur `envoyer-github.command` (envoie sur GitHub), puis sur `publier.command` (met en ligne).
+
+## Référencement (SEO et IA)
+- Ne pas supprimer : `google8285499579ffd6ec.html` (vérification Google Search Console), le fichier `.txt` au nom en chiffres et lettres (clé IndexNow pour Bing), `llms.txt` (résumé pour les assistants IA), `robots.txt`, `sitemap.xml`.
+- Si tu modifies une offre, un chiffre ou la FAQ : mets aussi à jour `llms.txt` et le bloc `application/ld+json` en haut de la page (demande à Claude).
+- L'adresse hellomedia-agency.com renvoie vers /fr/, /en/ ou /pl/ selon la langue du navigateur (réglage dans `vercel.json`).

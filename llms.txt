@@ -1,0 +1,38 @@
+# Hello Media
+
+> Hello Media is a two-person marketing agency (Sylwia and Antoine) that audits and improves the acquisition funnels of online course creators, coaches and online clubs whose offer already sells: Meta and Google ads, landing and sales pages, sales funnel and sales tracking. Work is delivered in French, English and Polish.
+
+## Pages
+- [Hello Media, French version](https://hellomedia-agency.com/fr/): main page, for French-speaking course creators and coaches
+- [Hello Media, English version](https://hellomedia-agency.com/en/)
+- [Hello Media, Polish version](https://hellomedia-agency.com/pl/)
+- [Legal notice](https://hellomedia-agency.com/en/legal-notice.html)
+- [Privacy policy](https://hellomedia-agency.com/en/privacy.html)
+
+## Entry offer: the Funnel Audit (« Audit Tunnel »)
+- Findings in 72 hours, with no commitment.
+- Real sales (Stripe or payment platform) compared with the sales Meta reports.
+- Review of active ads, funnel pages (sign-up, sales, thank-you) and tracking (pixel, Conversions API, events, UTM).
+- 10 fixes ranked by impact, a costed projection and a 30-day plan.
+- Measurement guarantee: if tracking does not reconcile real sales within ±10% in 14 days, the audit is refunded. No advertising result is guaranteed.
+- Deducted from the next step if the client continues within 30 days.
+
+## Next steps offered after the audit
+- Setup sprint: install tracking and restructure campaigns.
+- Launch package: support around product launches, from preparation to retargeting.
+- Monthly management: ongoing ad management steered by real sales.
+- The ad budget stays on the client's own ad account and is paid directly to Meta and Google.
+
+## Facts (sources stated on the site)
+- More than €1 million of ad spend managed on Meta and Google across 5 accounts (August 2023 to September 2026).
+- More than €5,000 of ad spend managed per day on average across accounts (May to September 2026).
+- Case study, Quanti Trading (investment club): 96 campaigns and €107,255 spent on Meta from August 2023 to September 2026, cost per lead from €4.27 to €10.95 on main markets. Video testimonial from its founder, Viken.
+- Funnel types: launch, evergreen, webinar, challenge, VSL, nurturing, upsell.
+
+## Who it is for
+- For: a service (course, coaching, club, online or offline) that already sells, with monthly ads or ready to start, and willing to change pages and funnel if the audit justifies it.
+- Not for: offers never sold to strangers, brochure websites with no sales goal.
+
+## Contact
+- Free 30-minute discovery call, booked from any page of the site.
+- Email: kontakt@hello-media.pl
