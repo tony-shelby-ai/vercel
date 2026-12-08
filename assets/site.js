@@ -9,7 +9,7 @@
   var KEY = 'hm_consent_v1';
   var lang = document.documentElement.lang || 'fr';
   var T = {
-    fr: { t: 'Cookies', p: 'Avec ton accord, on utilise des cookies pour mesurer l’audience du site et de nos pubs (Meta, Google). Détails : ', a: 'politique de confidentialité', ok: 'Accepter', no: 'Refuser' },
+    fr: { t: 'Cookies', p: 'Avec votre accord, nous utilisons des cookies pour mesurer l’audience du site et de nos pubs (Meta, Google). Détails : ', a: 'politique de confidentialité', ok: 'Accepter', no: 'Refuser' },
     en: { t: 'Cookies', p: 'With your consent, we use cookies to measure traffic to the site and our ads (Meta, Google). Details: ', a: 'privacy policy', ok: 'Accept', no: 'Decline' },
     pl: { t: 'Pliki cookie', p: 'Za Twoją zgodą używamy plików cookie do pomiaru ruchu w serwisie i skuteczności reklam (Meta, Google). Szczegóły: ', a: 'polityka prywatności', ok: 'Akceptuję', no: 'Odrzucam' }
   }[lang] || null;
